@@ -121,17 +121,11 @@ find_index([5, 1, 5, 2, 7, 9, 9, 9], 2) # 3
 def add(x, y):
     print(x + y)
 
-def manual_sum(arr):
-    total = 0
-    for num in [arr]:
-        total += num
-    print(total)
+add([2, 3])
+
 def find_index(arr, target):
     for i in range(len(arr)):
         if arr[i] == target:
             print(i)
-def multiply_all(nums):
-    product = 1
-    for num in nums:
-        product *= num
-    print(product)
+
+find_index([23, 13], 13)
